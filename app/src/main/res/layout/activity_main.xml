@@ -1,0 +1,178 @@
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:rowCount="2"
+    android:columnCount="3"
+    tools:context=".MainActivity">
+
+
+    <LinearLayout
+        android:id="@+id/Program"
+        android:orientation="vertical"
+        android:layout_width="60dp"
+        android:layout_height="85dp"
+        android:layout_margin="15dp"
+        android:layout_marginTop="60dp"
+        android:layout_gravity="left|top"
+        >
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/Programbutton"
+            android:gravity="center"
+            android:background="@drawable/next"
+            android:clickable="true"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:text="Program"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/News"
+        android:orientation="vertical"
+        android:layout_width="60dp"
+        android:layout_height="85dp"
+        android:layout_margin="15dp"
+        android:layout_marginTop="64dp"
+        android:layout_gravity="left|top"
+        >
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/Newsbutton"
+            android:gravity="center"
+            android:background="@drawable/next"
+
+            android:clickable="true"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:text="News"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/Schedule"
+        android:orientation="vertical"
+        android:layout_width="60dp"
+        android:layout_height="85dp"
+        android:layout_margin="15dp"
+        android:layout_marginTop="64dp"
+        android:layout_gravity="left|top"
+        >
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/Schedulebutton"
+            android:gravity="center"
+            android:background="@drawable/next"
+
+            android:clickable="true"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:text="Schedules"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/Metrobus"
+        android:orientation="vertical"
+        android:layout_width="60dp"
+        android:layout_height="85dp"
+        android:layout_margin="15dp"
+        android:layout_marginTop="64dp"
+        android:layout_gravity="left|top"
+        >
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/Metrobusbutton"
+            android:gravity="center"
+            android:background="@drawable/next"
+
+            android:clickable="true"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:text="Metrobus"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/Contacts"
+        android:orientation="vertical"
+        android:layout_width="60dp"
+        android:layout_height="85dp"
+        android:layout_margin="15dp"
+        android:layout_marginTop="64dp"
+        android:layout_gravity="left|top"
+        >
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/Contactsbutton"
+            android:gravity="center"
+            android:background="@drawable/next"
+
+            android:clickable="true"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:text="Contacts"
+            />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/Calendar"
+        android:orientation="vertical"
+        android:layout_width="60dp"
+        android:layout_height="85dp"
+        android:layout_margin="15dp"
+        android:layout_marginTop="64dp"
+        android:layout_gravity="left|top"
+        >
+        <ImageButton
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/Calendarbutton"
+            android:gravity="center"
+            android:background="@drawable/next"
+
+            android:clickable="true"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="24dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="6dp"
+            android:text="Calendar"
+            />
+
+    </LinearLayout>
+
+
+</GridLayout>
